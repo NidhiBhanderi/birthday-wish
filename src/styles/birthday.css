@@ -12,3 +12,7 @@
 /* Let the memories page grow vertically and begin at the top for scrolling. */
 .app-shell{overflow-x:hidden;overflow-y:auto}.stage-3{align-items:flex-start}.lightbox{align-items:flex-start}
 
+/* Keep every Memories caption and timeline sentence readable on narrow screens. */
+@media(max-width:680px){.photo-caption{height:auto;min-height:42px;line-height:1.35;overflow-wrap:anywhere}.timeline{padding-left:28px;gap:14px}.timeline:before{left:12px}.timeline-item,.timeline-item.right{align-self:stretch;width:100%;padding:0 0 0 16px}.timeline-dot,.timeline-item.right .timeline-dot{left:-28px;right:auto}.memory-card{align-items:flex-start}.memory-card p{display:block;font-size:10px;line-height:1.5}}
+@media(max-width:400px){.photo-grid{width:100%;max-width:100%;gap:12px 10px}.polaroid{min-width:0}.photo-caption{font-size:10px;padding:5px 2px}.memories-stage .stage-intro{padding:0 4px}.memory-card{flex-direction:row;align-items:flex-start}.memory-card img{flex:0 0 56px;width:56px;height:56px}.memory-card>div{min-width:0}.memory-card h3{overflow-wrap:anywhere}.memory-card p{display:block;font-size:10px}.eyebrow{max-width:100%;letter-spacing:.12em;gap:6px}}
+
